@@ -1,0 +1,5 @@
+---
+Checks: '-*,clang-analyzer-core.*'
+ExtraArgs:
+  - '-DCR_CLANG_TIDY_EXTRAARG_APPLIED=1'
+...
